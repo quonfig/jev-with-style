@@ -21,7 +21,7 @@
     "verify:examples": "qfg verify examples/2-knobs/quonfig && qfg verify examples/4-all-config/quonfig && qfg verify examples/5-declared/quonfig && qfg verify examples/6-live/quonfig"
   },
   "dependencies": {
-    "@quonfig/node": "^1.2.1",
+    "@quonfig/node": "^3.0.0",
     "@typesafe-ai/sdk": "^0.6.0",
     "mustache": "^4.2.0"
   },

@@ -52,7 +52,7 @@ export async function triage(quonfig: Quonfig, typesafe: TypeSafeClient, { custo
   const started = Date.now();
   const { answers } = await typesafe.systemOne({
     state: { email, plan: customer.plan, country: customer.country },
-    model: quonfig.getString("jev.model", ctx) ?? "jev-latest",
+    model: quonfig.getString("jev.model", ctx, "jev-latest"),
     questions,
   });
   return { answers, ms: Date.now() - started };

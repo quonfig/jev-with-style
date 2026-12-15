@@ -32,7 +32,7 @@ export const triage = defineDecision("support.triage.jev", {
 export function createTriage(quonfig: Quonfig, typesafe: TypeSafeClient) {
   return async function triage_(email: string, user: { key: string; plan: string }) {
     const ctx = { user };
-    if (!quonfig.isFeatureEnabled("jev.enabled", ctx)) return null; // kill switch
+    if (!quonfig.isEnabled("jev.enabled", ctx)) return null; // kill switch
 
     // Config value over declared defaults. `plan` is required here because the
     // declared prompt contains {{plan}}; leaving it out is a compile error.
